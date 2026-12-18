@@ -2,7 +2,7 @@
   "version": "2.0-modular",
   "channel": "@belajar.mengadu",
   "channelUrl": "https://www.youtube.com/@belajar.mengadu/shorts",
-  "uploadedMaxEp": 25,
+  "uploadedMaxEp": 26,
   "shortLinksMap": {
     "1": "https://www.youtube.com/shorts/mC4hzsAQHxU",
     "2": "https://www.youtube.com/shorts/-NoYpd_BCZs",
@@ -28,7 +28,8 @@
     "22": "https://www.youtube.com/shorts/KlmmUkIj97A",
     "23": "https://www.youtube.com/shorts/RoWtMcIwahA",
     "24": "https://www.youtube.com/shorts/Tle_W24KTC8",
-    "25": "https://www.youtube.com/shorts/BjK4vOxiSd4"
+    "25": "https://www.youtube.com/shorts/BjK4vOxiSd4",
+    "26": "https://www.youtube.com/shorts/HKS3RPnOdb0"
   },
   "tiktokLinksMap": {
     "1": "https://www.tiktok.com/@belajar.mengadu/video/7711238691288648966",
@@ -55,7 +56,8 @@
     "22": "https://www.tiktok.com/@belajar.mengadu/video/7719009960629259541",
     "23": "https://www.tiktok.com/@belajar.mengadu/video/7719407303761333525",
     "24": "https://www.tiktok.com/@belajar.mengadu/video/7719766503255575860",
-    "25": "https://www.tiktok.com/@belajar.mengadu/video/7720131588448652565"
+    "25": "https://www.tiktok.com/@belajar.mengadu/video/7720131588448652565",
+    "26": "https://www.tiktok.com/@belajar.mengadu/video/7720582307861499157"
   },
   "doaList": [
     {
@@ -967,7 +969,43 @@
       "kegunaan": "Dibaca saat pelaku usaha kecil atau pekerja merasa terpojok, kalah modal, dan tidak punya daya untuk melawan keadaan.",
       "hisnul_muslim": null,
       "keywords": "tak berdaya kalah saing gulung tikar minta tolong nabi nuh"
+    },
+    {
+      "ep": 26,
+      "jenis": "quran",
+      "kunci": "28:16",
+      "sumber": "QS. Al-Qasas: 16 (Potongan Doa)",
+      "potongan": "potongan Rabbi inni zhalamtu nafsi faghfir li",
+      "paralel": "",
+      "tema": "dipandang sebelah mata karena belum sukses secara materi",
+      "kategori": "mental",
+      "arab": "رَبِّ إِنِّي ظَلَمْتُ نَفْسِي فَاغْفِرْ لِي",
+      "latin": "Rabbi innī ẓalamtu nafsī faghfir lī.",
+      "arti": "Ya Tuhanku, sesungguhnya aku telah menganiaya diriku sendiri karena itu ampunilah aku.",
+      "tafsir": "Daripada sibuk mengejar pengakuan manusia yang mengukur derajat dari harta dan jabatan, ayat ini mengajak kita fokus memperbaiki kedudukan diri di hadapan Allah.",
+      "sejarah": "Ucapan spontan Nabi Musa AS yang langsung memohon ampun begitu menyadari kekeliruannya, sehingga Allah pun mengampuninya.",
+      "kegunaan": "Menenangkan hati saat diremehkan dalam acara keluarga, reuni, atau lingkungan sosial karena kondisi ekonomi yang masih pas-pasan.",
+      "hisnul_muslim": null,
+      "keywords": "dipandang sebelah mata diremehkan reuni keluarga belum sukses"
+    },
+    {
+      "ep": 26,
+      "jenis": "hadis",
+      "kunci": "muslim:483",
+      "sumber": "HR. Muslim no. 483 (Doa Sujud)",
+      "potongan": "doa sujud Allahummaghfir li dzanbi kullahu, diqqahu wa jillahu, wa awwalahu wa akhirahu, wa 'alaniyatahu wa sirrahu",
+      "paralel": "",
+      "tema": "dipandang sebelah mata karena belum sukses secara materi",
+      "kategori": "mental",
+      "arab": "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ، دِقَّهُ وَجِلَّهُ، وَأَوَّلَهُ وَآخِرَهُ، وَعَلَانِيَتَهُ وَسِرَّهُ",
+      "latin": "Allāhummaghfir lī dzanbī kullahū, diqqahū wa jillahū, wa awwalahū wa ākhirahū, wa 'alāniyatahū wa sirrah.",
+      "arti": "Ya Allah, ampunilah seluruh dosaku, yang kecil maupun yang besar, yang awal maupun yang akhir, yang terang-terangan maupun yang tersembunyi.",
+      "tafsir": "Sujud adalah posisi paling rendah secara fisik namun paling dekat dengan Allah. Merendahkan hati total di hadapan Pemilik langit dan bumi membuat pandangan rendah manusia terasa tidak ada artinya.",
+      "sejarah": "Abu Hurairah RA meriwayatkan bahwa Rasulullah SAW membaca doa permohonan ampun yang menyeluruh ini ketika berada di dalam sujud shalatnya.",
+      "kegunaan": "Dibaca saat sujud untuk menguatkan harga diri seorang mukmin bahwa kemuliaan sejati berasal dari ampunan Allah, bukan penilaian manusia.",
+      "hisnul_muslim": 44,
+      "keywords": "sujud diremehkan harga diri rendah hati ampunan"
     }
   ],
-  "rev": 3
+  "rev": 4
 }
