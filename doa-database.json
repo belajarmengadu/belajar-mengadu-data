@@ -2,7 +2,7 @@
   "version": "2.0-modular",
   "channel": "@belajar.mengadu",
   "channelUrl": "https://www.youtube.com/@belajar.mengadu/shorts",
-  "uploadedMaxEp": 26,
+  "uploadedMaxEp": 27,
   "shortLinksMap": {
     "1": "https://www.youtube.com/shorts/mC4hzsAQHxU",
     "2": "https://www.youtube.com/shorts/-NoYpd_BCZs",
@@ -29,7 +29,8 @@
     "23": "https://www.youtube.com/shorts/RoWtMcIwahA",
     "24": "https://www.youtube.com/shorts/Tle_W24KTC8",
     "25": "https://www.youtube.com/shorts/BjK4vOxiSd4",
-    "26": "https://www.youtube.com/shorts/HKS3RPnOdb0"
+    "26": "https://www.youtube.com/shorts/HKS3RPnOdb0",
+    "27": "https://www.youtube.com/shorts/665880O9dx8"
   },
   "tiktokLinksMap": {
     "1": "https://www.tiktok.com/@belajar.mengadu/video/7711238691288648966",
@@ -57,7 +58,8 @@
     "23": "https://www.tiktok.com/@belajar.mengadu/video/7719407303761333525",
     "24": "https://www.tiktok.com/@belajar.mengadu/video/7719766503255575860",
     "25": "https://www.tiktok.com/@belajar.mengadu/video/7720131588448652565",
-    "26": "https://www.tiktok.com/@belajar.mengadu/video/7720582307861499157"
+    "26": "https://www.tiktok.com/@belajar.mengadu/video/7720582307861499157",
+    "27": "https://www.tiktok.com/@belajar.mengadu/video/7720949520456092949"
   },
   "doaList": [
     {
@@ -1005,7 +1007,43 @@
       "kegunaan": "Dibaca saat sujud untuk menguatkan harga diri seorang mukmin bahwa kemuliaan sejati berasal dari ampunan Allah, bukan penilaian manusia.",
       "hisnul_muslim": 44,
       "keywords": "sujud diremehkan harga diri rendah hati ampunan"
+    },
+    {
+      "ep": 27,
+      "jenis": "quran",
+      "kunci": "19:4",
+      "sumber": "QS. Maryam: 4 (Potongan Doa)",
+      "potongan": "ayat utuh Rabbi inni wahanal-'azhmu minni wasyta'alar-ra'su syaiban wa lam akun bidu'a'ika rabbi syaqiyya",
+      "paralel": "",
+      "tema": "cemas mikirin masa tua, nggak punya dana pensiun dan takut merepotkan anak",
+      "kategori": "ekonomi",
+      "arab": "رَبِّ إِنِّي وَهَنَ الْعَظْمُ مِنِّي وَاشْتَعَلَ الرَّأْسُ شَيْبًا وَلَمْ أَكُنْ بِدُعَائِكَ رَبِّ شَقِيًّا",
+      "latin": "Rabbi innī wahanal-'aẓmu minnī wasyta'alar-ra'su syaibaw-wa lam akun bidu'ā'ika rabbi syaqiyyā.",
+      "arti": "Ya Tuhanku, sesungguhnya tulangku telah lemah dan kepalaku telah ditumbuhi uban, dan aku belum pernah kecewa dalam berdoa kepada Engkau, ya Tuhanku.",
+      "tafsir": "Kalimat 'wa lam akun bidu'a'ika rabbi syaqiyya' mengandung optimisme luar biasa di usia yang menua: sepanjang hidup berdoa kepada Allah tidak pernah berakhir sia-sia, maka di masa tua pun Allah tidak akan menelantarkan hamba-Nya.",
+      "sejarah": "Munajat penuh kelembutan Nabi Zakariya AS di usia lanjut ketika fisiknya mulai melemah, namun keyakinannya terhadap kasih sayang Allah tetap kokoh.",
+      "kegunaan": "Dibaca saat cemas memikirkan hari tua, ketiadaan dana pensiun, dan harapan agar tidak merepotkan anak-anak kelak.",
+      "hisnul_muslim": null,
+      "keywords": "masa tua dana pensiun uban tulang lemah takut merepotkan anak"
+    },
+    {
+      "ep": 27,
+      "jenis": "quran",
+      "kunci": "23:118",
+      "sumber": "QS. Al-Mu'minun: 118 (Potongan Doa)",
+      "potongan": "ayat utuh Rabbighfir warham wa anta khairur-rahimin",
+      "paralel": "",
+      "tema": "cemas mikirin masa tua, nggak punya dana pensiun dan takut merepotkan anak",
+      "kategori": "ekonomi",
+      "arab": "رَبِّ اغْفِرْ وَارْحَمْ وَأَنْتَ خَيْرُ الرَّاحِمِينَ",
+      "latin": "Rabbighfir warḥam wa anta khairur-rāḥimīn.",
+      "arti": "Ya Tuhanku, berilah ampun dan berilah rahmat, dan Engkau adalah Pemberi rahmat Yang Paling Baik.",
+      "tafsir": "Ayat penutup Surah Al-Mu'minun yang ringkas namun merangkum seluruh kebutuhan manusia hingga akhir hayat: ampunan atas kekurangan masa lalu dan limpahan kasih sayang Allah di sisa umur.",
+      "sejarah": "Allah mengajarkan kalimat penutup surah ini sebagai permohonan pamungkas hamba yang mengharapkan rahmat dan penjagaan-Nya.",
+      "kegunaan": "Doa harian memohon perlindungan dan kasih sayang Allah di masa tua serta keberkahan bagi keluarga.",
+      "hisnul_muslim": null,
+      "keywords": "rahmat masa tua sisa umur ampunan pensiun"
     }
   ],
-  "rev": 5
+  "rev": 6
 }
