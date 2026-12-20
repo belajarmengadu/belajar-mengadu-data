@@ -2,7 +2,7 @@
   "version": "2.0-modular",
   "channel": "@belajar.mengadu",
   "channelUrl": "https://www.youtube.com/@belajar.mengadu/shorts",
-  "uploadedMaxEp": 27,
+  "uploadedMaxEp": 28,
   "shortLinksMap": {
     "1": "https://www.youtube.com/shorts/mC4hzsAQHxU",
     "2": "https://www.youtube.com/shorts/-NoYpd_BCZs",
@@ -30,7 +30,8 @@
     "24": "https://www.youtube.com/shorts/Tle_W24KTC8",
     "25": "https://www.youtube.com/shorts/BjK4vOxiSd4",
     "26": "https://www.youtube.com/shorts/HKS3RPnOdb0",
-    "27": "https://www.youtube.com/shorts/665880O9dx8"
+    "27": "https://www.youtube.com/shorts/665880O9dx8",
+    "28": "https://www.youtube.com/shorts/eRKikDutPOk"
   },
   "tiktokLinksMap": {
     "1": "https://www.tiktok.com/@belajar.mengadu/video/7711238691288648966",
@@ -59,7 +60,8 @@
     "24": "https://www.tiktok.com/@belajar.mengadu/video/7719766503255575860",
     "25": "https://www.tiktok.com/@belajar.mengadu/video/7720131588448652565",
     "26": "https://www.tiktok.com/@belajar.mengadu/video/7720582307861499157",
-    "27": "https://www.tiktok.com/@belajar.mengadu/video/7720949520456092949"
+    "27": "https://www.tiktok.com/@belajar.mengadu/video/7720949520456092949",
+    "28": "https://www.tiktok.com/@belajar.mengadu/video/7721312849850649876"
   },
   "doaList": [
     {
@@ -1043,7 +1045,43 @@
       "kegunaan": "Doa harian memohon perlindungan dan kasih sayang Allah di masa tua serta keberkahan bagi keluarga.",
       "hisnul_muslim": null,
       "keywords": "rahmat masa tua sisa umur ampunan pensiun"
+    },
+    {
+      "ep": 28,
+      "jenis": "quran",
+      "kunci": "2:186",
+      "sumber": "QS. Al-Baqarah: 186 (Potongan Awal)",
+      "potongan": "potongan awal Wa idza sa'alaka 'ibadi 'anni fa inni qarib, ujibu da'watad-da'i idza da'ani",
+      "paralel": "",
+      "tema": "kesepian di usia dewasa, teman makin sedikit dan semua beban dipendam sendiri",
+      "kategori": "mental",
+      "arab": "وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ",
+      "latin": "Wa idzā sa'alaka 'ibādī 'annī fa innī qarīb, ujību da'watad-dā'i idzā da'ān.",
+      "arti": "Dan apabila hamba-hamba-Ku bertanya kepadamu tentang Aku, maka (jawablah), bahwasanya Aku adalah dekat. Aku mengabulkan permohonan orang yang berdoa apabila ia memohon kepada-Ku.",
+      "tafsir": "Dalam ayat-ayat lain di Al-Qur'an, pertanyaan sahabat biasanya dijawab dengan 'Qul' (Katakanlah...), namun khusus pada ayat tentang doa ini Allah menjawab langsung tanpa perantara: 'Fa inni qarib' (Sesungguhnya Aku dekat). Tidak ada ruang tunggu untuk mengadu kepada-Nya.",
+      "sejarah": "Diriwayatkan bahwa beberapa sahabat bertanya kepada Nabi SAW apakah Tuhan mereka dekat sehingga mereka berbisik dalam doa, atau jauh sehingga mereka harus berseru keras; maka turunlah ayat yang menenangkan hati ini.",
+      "kegunaan": "Obat kesepian di usia dewasa ketika teman makin sibuk dan tidak ada manusia yang sempat mendengarkan keluh kesah kita.",
+      "hisnul_muslim": null,
+      "keywords": "kesepian usia dewasa tidak punya teman cerita allah dekat doa dikabulkan"
+    },
+    {
+      "ep": 28,
+      "jenis": "quran",
+      "kunci": "22:78",
+      "sumber": "QS. Al-Hajj: 78 (Potongan Akhir)",
+      "potongan": "potongan akhir Huwa maulakum, fa ni'mal-maula wa ni'man-nashir",
+      "paralel": "",
+      "tema": "kesepian di usia dewasa, teman makin sedikit dan semua beban dipendam sendiri",
+      "kategori": "mental",
+      "arab": "هُوَ مَوْلَاكُمْ ۖ فَنِعْمَ الْمَوْلَىٰ وَنِعْمَ النَّصِيرُ",
+      "latin": "Huwa maulākum, fa ni'mal-maulā wa ni'man-naṣīr.",
+      "arti": "Dialah Pelindungmu, maka Dialah sebaik-baik Pelindung dan sebaik-baik Penolong.",
+      "tafsir": "Al-Maula berarti Pelindung yang mengurus segala urusan hamba-Nya dengan penuh kasih sayang, dan An-Nashir adalah Penolong yang tidak pernah mengecewakan saat manusia lain pergi.",
+      "sejarah": "Penegasan penutup Surah Al-Hajj agar orang-orang beriman berpegang teguh kepada tali Allah dan tidak merasa sendirian menghadapi beratnya perjalanan hidup.",
+      "kegunaan": "Penguat batin di malam hari saat merasa memikul segalanya sendirian.",
+      "hisnul_muslim": null,
+      "keywords": "sendirian pelindung penolong kesepian bersandar"
     }
   ],
-  "rev": 6
+  "rev": 7
 }
