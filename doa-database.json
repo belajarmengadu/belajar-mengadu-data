@@ -31,7 +31,13 @@
     "25": "https://www.youtube.com/shorts/BjK4vOxiSd4",
     "26": "https://www.youtube.com/shorts/HKS3RPnOdb0",
     "27": "https://www.youtube.com/shorts/665880O9dx8",
-    "28": "https://www.youtube.com/shorts/eRKikDutPOk"
+    "28": "https://www.youtube.com/shorts/eRKikDutPOk",
+    "29": "https://www.youtube.com/shorts/-1l3RMxcRPQ",
+    "30": "https://www.youtube.com/shorts/jfwYBizgaR8",
+    "31": "https://www.youtube.com/shorts/fGOys-jcw1I",
+    "32": "https://www.youtube.com/shorts/mGl5sxCG_7M",
+    "33": "https://www.youtube.com/shorts/whdP7ukg_IY",
+    "34": "https://www.youtube.com/shorts/IUYGEldiFQM"
   },
   "tiktokLinksMap": {
     "1": "https://www.tiktok.com/@belajar.mengadu/video/7711238691288648966",
@@ -61,7 +67,13 @@
     "25": "https://www.tiktok.com/@belajar.mengadu/video/7720131588448652565",
     "26": "https://www.tiktok.com/@belajar.mengadu/video/7720582307861499157",
     "27": "https://www.tiktok.com/@belajar.mengadu/video/7720949520456092949",
-    "28": "https://www.tiktok.com/@belajar.mengadu/video/7721312849850649876"
+    "28": "https://www.tiktok.com/@belajar.mengadu/video/7721312849850649876",
+    "29": "https://www.tiktok.com/@belajar.mengadu/video/7721605994723298580",
+    "30": "https://www.tiktok.com/@belajar.mengadu/video/7721996719969340693",
+    "31": "https://www.tiktok.com/@belajar.mengadu/video/7722349599511284993",
+    "32": "https://www.tiktok.com/@belajar.mengadu/video/7722805930663939349",
+    "33": "https://www.tiktok.com/@belajar.mengadu/video/7723146204799913236",
+    "34": "https://www.tiktok.com/@belajar.mengadu/video/7723527734642707732"
   },
   "doaList": [
     {
@@ -1301,5 +1313,5 @@
       "audio_tts": "./audio-tts/ep-34-bukhari-6326.mp3"
     }
   ],
-  "rev": 9
+  "rev": 10
 }
